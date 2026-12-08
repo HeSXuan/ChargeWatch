@@ -1,0 +1,23 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+
+# Signing secrets: keep local only
+keystore.properties
+*.jks
+*.keystore
+
+# Build artifacts / APK: publish via GitHub Releases instead
+dist/
+*.apk
+
+# Screenshot containing Wi-Fi SSID / per-app usage (keep local)
+docs/device-deep-apps.png
